@@ -1,6 +1,6 @@
 amqp==5.3.1
 APScheduler==3.11.3
-certifi==2026.7.22
+certifi==2026.10.18
 Chameleon==4.6.0
 charset-normalizer==3.4.9
 colander==2.0
@@ -39,7 +39,7 @@ translationstring==1.4
 typing_extensions==4.16.0
 tzdata==2026.3
 tzlocal==5.4.4
-urllib3==2.7.0
+urllib3==2.8.0
 venusian==3.1.1
 vine==5.1.0
 waitress==3.0.2

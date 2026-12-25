@@ -10,8 +10,8 @@
 # `init: true`, or `docker run --init`): pserve installs no SIGTERM handler.
 # deploy/compose.yml is the service definition; deploy/README.md is the runbook.
 
-# python:3.12-slim, multi-arch index digest as of 2026-11-12
-FROM python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+# python:3.12-slim, multi-arch index digest as of 2026-12-25
+FROM python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
 
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 
